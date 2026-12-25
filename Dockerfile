@@ -3,7 +3,7 @@ FROM python:3.12-slim
 LABEL org.opencontainers.image.title="nas-anomaly-sentinel" \
       org.opencontainers.image.description="Early ransomware / anomaly detection for home NAS shares and Docker containers" \
       org.opencontainers.image.source="https://github.com/sayhakilic61/nas-anomaly-sentinel" \
-      org.opencontainers.image.licenses="MIT"
+      org.opencontainers.image.licenses="LicenseRef-All-Rights-Reserved"
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1

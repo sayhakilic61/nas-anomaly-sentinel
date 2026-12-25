@@ -1,7 +1,7 @@
 # NAS Anomaly Sentinel
 
 ![CI](https://github.com/sayhakilic61/nas-anomaly-sentinel/actions/workflows/ci.yml/badge.svg)
-![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+![Lisans](https://img.shields.io/badge/Lisans-T%C3%BCm%20Haklar%C4%B1%20Sakl%C4%B1-8A2BE2)
 ![Docker](https://img.shields.io/badge/docker-compose-2496ED.svg)
 
 Evdeki bir NAS üzerinde, tek bir Docker container ile **fidye yazılımını (ransomware) erken fark etmek** için yazılmış, açıklanabilir bir anomali tespit sistemi.
@@ -275,4 +275,4 @@ Testleri çalıştırmak için: `pip install pytest docker && python -m pytest -
 
 ## Lisans
 
-MIT. Bkz. [LICENSE](LICENSE).
+**Tüm Hakları Saklıdır.** Kod yalnızca görüntüleme ve inceleme içindir; yazılı izin olmadan kopyalanamaz, değiştirilemez, dağıtılamaz veya başka projelerde kullanılamaz. Ayrıntılar ve FSEK uyarısı: [LICENSE](LICENSE).
