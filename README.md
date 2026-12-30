@@ -194,7 +194,7 @@ Sentinel herhangi bir klasörü izleyebildiği için aynı yaklaşım NAS dış�
    SMTP_PORT=587
    SMTP_TLS=starttls
    SMTP_USER=siz@gmail.com
-   SMTP_PASSWORD=uygulama-sifresi   # Gmail "Uygulama şifresi"
+   SMTP_PASSWORD=<uygulama şifreniz>   # Gmail "Uygulama şifresi"
    MAIL_TO=siz@gmail.com
    ```
 5. `docker compose up -d`
