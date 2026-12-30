@@ -140,8 +140,6 @@ Sistem, bir ev NAS'ında gerçek paylaşımların yanında demo sandbox ile test
 | Boşta CPU | %0,03 |
 | RAM | 57,5 MB (socket proxy: 18 MB) |
 
-![Kaynak kullanımı](docs/05-kaynak-kullanimi.png)
-
 **Senaryolar ve sonuçlar**
 
 | Senaryo | Sonuç |
